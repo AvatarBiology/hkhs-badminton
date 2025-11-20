@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HKHS 羽球社 上課規範與流程說明</title>
+    <!-- 引入 Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 設置基本字體和背景 */
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            background-color: #f7f7f7;
+            color: #1f2937;
+        }
+        /* 定義主題顏色 */
+        .primary-bg { background-color: #4f46e5; }
+        .primary-text { color: #4f46e5; }
+        .primary-border { border-color: #4f46e5; }
+        /* 卡片陰影與圓角 */
+        .card {
+            background-color: white;
+            border-radius: 0.75rem; /* rounded-xl */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+        }
+        /* 標題裝飾線 */
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: #4f46e5;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto space-y-10">
+
+        <!-- 頂部標題區 -->
+        <header class="text-center py-8 primary-bg rounded-xl shadow-lg">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-2">
+                HKHS 羽球社
+            </h1>
+            <p class="text-lg sm:text-xl text-indigo-200">
+                社課規範、參與流程與幹部職責說明
+            </p>
+        </header>
+
+        <!-- 基本資訊 -->
+        <section class="card p-6 sm:p-8">
+            <h2 class="section-title text-2xl font-bold primary-text mb-6">基本資訊</h2>
+            
+            <div class="space-y-4">
+                <!-- 上課時間 -->
+                <div class="space-y-1 p-2 border-l-4 primary-border">
+                    <p class="font-bold primary-text text-lg">🕒 上課時間</p>
+                    <p>學校規定的社課時間 (週四 第6、7節，約 14:00 - 15:00)</p>
+                </div>
+
+                <!-- 上課地點 -->
+                <div class="space-y-1 p-2 border-l-4 primary-border">
+                    <p class="font-bold primary-text text-lg">📍 上課地點</p>
+                    <p>
+                        <span class="font-semibold primary-text">晴天主場地:</span> 學務處前中庭 & 停車場前廣場 (戶外場地)<br>
+                        <span class="font-semibold primary-text">雨備場地:</span> 物理實驗室 (僅限進行體能訓練、羽球策略講解或觀看教學影片等非實戰活動，確保空間安全。)
+                    </p>
+                </div>
+
+                <!-- 服裝與器材要求 -->
+                <div class="space-y-1 p-2 border-l-4 primary-border">
+                    <p class="font-bold primary-text text-lg">👕 服裝與器材要求</p>
+                    <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                        <li><span class="font-semibold primary-text">服裝:</span> 務必穿著運動服裝及<span class="font-bold">非留痕運動鞋</span>，以維護場地並確保運動安全。</li>
+                        <li><span class="font-semibold primary-text">球具:</span> 社員可自行攜帶羽球拍與羽球。</li>
+                        <li><span class="font-semibold primary-text">學校器材:</span> 學校提供少量球拍與練習球供借用，請主動向器材長登記，並於下課前歸還。</li>
+                    </ul>
+                </div>
+
+                <!-- 上課內容 -->
+                <div class="space-y-1 p-2 border-l-4 primary-border">
+                    <p class="font-bold primary-text text-lg">📝 上課內容</p>
+                    <p>自由練習、組團進行單打或雙打，未組團的同學將由老師或活動長進行分配。不定期舉辦趣味競賽。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 社課參與流程與規範 -->
+        <section class="card p-6 sm:p-8">
+            <h2 class="section-title text-2xl font-bold primary-text mb-6">社課規範與流程</h2>
+            
+            <!-- 點名規則 -->
+            <div class="mb-6">
+                <h3 class="text-xl font-bold primary-text mb-3">點名規則</h3>
+                <div class="bg-indigo-50 p-4 rounded-lg border border-indigo-200 space-y-3">
+                    <p><span class="font-bold">第6節點名方式：</span></p>
+                    <ul class="list-disc pl-5 text-gray-700">
+                        <li>上課鐘響後，<span class="font-bold">5分鐘內</span>完成點名，唱名未到者記<span class="font-bold">遲到</span>。</li>
+                        <li>超過<span class="font-bold">10分鐘</span>仍未到者，記<span class="font-bold">曠課（未到）</span>。</li>
+                    </ul>
+                    <hr class="border-indigo-200">
+                    <p><span class="font-bold">第7節點名方式：</span></p>
+                    <ul class="list-disc pl-5 text-gray-700">
+                        <li>下課鐘響前<span class="font-bold">10分鐘</span>開始唱名。完成點名者可去換衣服、拿書包。</li>
+                        <li>放學鐘聲響起後仍未點名者，記<span class="font-bold">曠課（早退）</span>。</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- 參與流程 -->
+            <div class="mb-6">
+                <h3 class="text-xl font-bold primary-text mb-3">社課參與流程</h3>
+                <ol class="list-decimal pl-5 text-gray-700 space-y-2">
+                    <li><span class="font-bold">第6節:</span> 上課點名 ⮕ 進行暖身活動 ⮕ 組隊 ⮕ 單打 or 雙打 ⮕ 下課休息。</li>
+                    <li><span class="font-bold">第7節:</span> 團體活動時間 (既定活動 or 自由時間) ⮕ 下課前點名 ⮕ 放學。</li>
+                    <li><span class="font-bold">自由時間報備:</span> 自由時間若須離開社團活動場地者，請<span class="font-bold">主動向指導老師報備</span>。老師不在則須向社長或器材長報備，以維護校園安全。</li>
+                    <li><span class="font-bold">免參與分組:</span> 因身體不適、受傷等因素而無法打球者，請在<span class="font-bold">上課點名時告知老師</span>，當天即可不加入分組，可於上課場地或健康中心休息。</li>
+                </ol>
+            </div>
+            
+            <!-- 特別叮嚀：安全與責任 -->
+            <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+                <h3 class="font-bold text-red-700 text-lg mb-1">🚨 安全與責任</h3>
+                <ul class="list-disc pl-5 text-red-600 space-y-1 text-sm">
+                    <li><span class="font-bold">運動安全:</span> 課前請務必確實進行全身暖身，課後進行緩和伸展。</li>
+                    <li><span class="font-bold">器材損壞:</span> 借用學校器材需愛惜使用。若有<span class="font-bold">惡意或重大損壞、遺失</span>，需負擔部分或全部賠償責任。</li>
+                    <li><span class="font-bold">溝通管道:</span> 請務必加入社團專屬的 Line 群組，所有重要通知將在此發布。</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 社團幹部職責 -->
+        <section class="card p-6 sm:p-8">
+            <h2 class="section-title text-2xl font-bold primary-text mb-6">社團幹部職責 (徵才中)</h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 指導老師 -->
+                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <h3 class="font-bold primary-text text-lg mb-2">👨‍🏫 指導老師</h3>
+                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                        <li>負責課堂點名，確實登記出席、遲到、曠課人數。</li>
+                        <li>確認同學積極投入羽球活動，協助處理受傷等緊急狀況。</li>
+                    </ul>
+                </div>
+
+                <!-- 社長 -->
+                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <h3 class="font-bold primary-text text-lg mb-2">👑 社長 (1位)</h3>
+                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                        <li>負責至學務處登記借用球架、球網、球具，並填寫器材借用登記表。</li>
+                        <li>於課堂點名時進行球架與球網之架設。</li>
+                        <li>社長不在時，由器材長代理職責。</li>
+                    </ul>
+                </div>
+                
+                <!-- 器材長 -->
+                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <h3 class="font-bold primary-text text-lg mb-2">🛠️ 器材長 (共2位，徵才中)</h3>
+                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                        <li>協助社長進行球具借用、架設球網，社長不在時須代理社長職務。</li>
+                        <li>協助清點球拍、羽球數量，放學前點名時 (第7節前10分鐘) 即可清點並送去歸還。</li>
+                    </ul>
+                </div>
+
+                <!-- 活動長 -->
+                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <h3 class="font-bold primary-text text-lg mb-2">🏅 活動長 (共1~2位，徵才中)</h3>
+                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                        <li>負責帶領課前暖身操，確保運動安全。</span></li>
+                        <li>以羽球作為媒介，設計趣味競賽或團隊活動。</li>
+                        <li>講解並帶領社員進行上述活動。</li>
+                    </ul>
+                </div>
+
+                <!-- 媒體長 -->
+                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <h3 class="font-bold primary-text text-lg mb-2">📸 媒體長 (共1~2位，徵才中)</h3>
+                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                        <li>於活動中協助拍照攝影，留下社員的活動紀錄，並上傳社團雲端相簿。</li>
+                        <li>經營 Meta 平台 (使用 IG 或 Thread )，為 HKHS 羽球社留下可以傳承的紀錄。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 底部 -->
+        <footer class="text-center text-gray-500 text-sm pt-4">
+            <p>&copy; HKHS 羽球社 - 共同維護優質社課環境</p>
+        </footer>
+
+    </div>
+</body>
+</html>
